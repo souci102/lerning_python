@@ -1,0 +1,79 @@
+from PIL import Image, ImageOps
+
+
+#image = Image.open("monro_red_cropped.jpg")
+#image1 = Image.open("monro_red_cropped1.jpg")
+#image2 = Image.blend(image, image1, 0.5)
+#image2.save("monro_red_cropped1+1.jpg")
+#image2.save("monro_red_blend.jpg")
+#image=Image.open("monro_red1.jpg")
+#left=100
+#top=0
+#right=image.width
+#bot=image.height
+
+
+#cropped=image.crop((left, top, right, bot))
+#cropped.save("monro_red_cropped1.jpg")
+
+#print(image.mode)
+
+#red, green, blue = image.split()
+#print(red)
+#print(green)
+#print(blue)
+
+#monro_red=red
+#monro_red.save("monro_red1.jpg")
+#monro_green=green
+#monro_green.save("monro_green.jpg")
+#monro_blue=blue
+#monro_blue.save("monro_blue.jpg")
+
+#new_manro=Image.merge("RGB", (red, green, blue))
+#new_manro.save("new_manro.jpg")
+
+#print(image.width)
+#print(image.height)
+
+#rgb_image=image.convert("RGB")
+#print(rgb_image.mode)
+
+image=Image.open("monro_blue.jpg")
+left=50
+top=0
+right=image.width-50
+bot=image.height
+#cropped=image.crop((left,top,right,bot))
+#cropped.save("monro_blue_cropped.jpg")
+
+image = Image.open("monro_red_cropped.jpg")
+image1 = Image.open("monro_blue_cropped.jpg")
+image2 = Image.blend(image, image1, 0.5)
+image2.save("monro_red_blue_cropped.jpg")
+
+image3=Image.open("monro_red_cropped.jpg")
+image4=Image.open("monro_green_cropped.jpg")
+
+#cropped=image4.crop((left,top,right,bot))
+#cropped.save("monro_green_cropped.jpg")
+print(image3.width)
+print(image4.width)
+print(image3.height)
+print(image4.height)
+
+image5=Image.open("monro_red_cropped.jpg")
+image4=Image.open("monro_blue_cropped.jpg")
+image6=Image.open("monro_green_cropped.jpg")
+
+image7=Image.blend(image4, image5, image6, 0.5)
+image7.save("monro_blend_red_green_blue.jpg")
+#print(image5.width)
+#print(image4.width)
+#print(image5.height)
+#print(image4.height)
+
+#image7=Image.open("monro_blend_red_green_blue.jpg")
+#colorized=ImageOps.colorize(image7, black ="white", white ="blue")
+#colorized.save("tets.jpg")
+
